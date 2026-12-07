@@ -1,0 +1,28 @@
+{
+ "onnx": "nslkdd_focal.onnx",
+ "dataset": "nslkdd",
+ "scenario": "burst",
+ "window": 1000,
+ "tau": 0.5,
+ "min_alerts": 3,
+ "rare_classes": [
+  "R2L",
+  "U2R"
+ ],
+ "n_windows": 20,
+ "stream_rare_recall": 0.12796208530805686,
+ "stream_rare_flagged": 0.13642518618821936,
+ "rare_alert_precision": 0.984375,
+ "campaign_windows": 9,
+ "campaign_windows_alerted": 1.0,
+ "quiet_windows_false_alert": 0.0,
+ "calib_windows": 2,
+ "adaptive_threshold": 3.0,
+ "campaign_windows_alerted_adaptive": 1.0,
+ "quiet_windows_false_alert_adaptive": 0.0,
+ "psi_drift_windows": 0,
+ "latency_ms_p50": 2.2510000000000003,
+ "latency_ms_p95": 2.8883,
+ "latency_ms_p99": 3.02966,
+ "throughput_rows_per_s": 461088.4993761888
+}

@@ -1,0 +1,19 @@
+{
+ "apache2": "DoS",
+ "httptunnel": "R2L",
+ "mailbomb": "DoS",
+ "mscan": "Probe",
+ "named": "R2L",
+ "processtable": "DoS",
+ "ps": "U2R",
+ "saint": "Probe",
+ "sendmail": "R2L",
+ "snmpgetattack": "R2L",
+ "snmpguess": "R2L",
+ "sqlattack": "U2R",
+ "udpstorm": "DoS",
+ "worm": "R2L",
+ "xlock": "R2L",
+ "xsnoop": "R2L",
+ "xterm": "U2R"
+}

@@ -1,0 +1,34 @@
+[
+ {
+  "onnx": "nslkdd_ce.onnx",
+  "size_kb": 212.1,
+  "max_abs_diff": 6.258487701416016e-07,
+  "argmax_agreement": 1.0,
+  "rows_checked": 5000,
+  "run": "ce_seed0"
+ },
+ {
+  "onnx": "nslkdd_focal.onnx",
+  "size_kb": 212.1,
+  "max_abs_diff": 4.76837158203125e-07,
+  "argmax_agreement": 1.0,
+  "rows_checked": 5000,
+  "run": "focal_seed0"
+ },
+ {
+  "onnx": "unsw_ce.onnx",
+  "size_kb": 223.2,
+  "max_abs_diff": 8.344650268554688e-07,
+  "argmax_agreement": 1.0,
+  "rows_checked": 5000,
+  "run": "ce_seed0"
+ },
+ {
+  "onnx": "unsw_focal.onnx",
+  "size_kb": 223.2,
+  "max_abs_diff": 8.344650268554688e-07,
+  "argmax_agreement": 1.0,
+  "rows_checked": 5000,
+  "run": "focal_g1.0_seed0"
+ }
+]

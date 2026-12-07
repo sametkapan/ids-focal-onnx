@@ -1,0 +1,30 @@
+{
+ "onnx": "unsw_ce.onnx",
+ "dataset": "unsw",
+ "scenario": "burst",
+ "window": 1000,
+ "tau": 0.5,
+ "min_alerts": 3,
+ "rare_classes": [
+  "Analysis",
+  "Backdoor",
+  "Shellcode",
+  "Worms"
+ ],
+ "n_windows": 81,
+ "stream_rare_recall": 0.16587395957193818,
+ "stream_rare_flagged": 0.9946492271105827,
+ "rare_alert_precision": 0.3398294762484775,
+ "campaign_windows": 9,
+ "campaign_windows_alerted": 1.0,
+ "quiet_windows_false_alert": 0.9444444444444444,
+ "calib_windows": 8,
+ "adaptive_threshold": 13.57,
+ "campaign_windows_alerted_adaptive": 1.0,
+ "quiet_windows_false_alert_adaptive": 0.0,
+ "psi_drift_windows": 21,
+ "latency_ms_p50": 2.303,
+ "latency_ms_p95": 2.777,
+ "latency_ms_p99": 3.0024,
+ "throughput_rows_per_s": 429882.7288771003
+}

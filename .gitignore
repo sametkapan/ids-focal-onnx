@@ -1,0 +1,12 @@
+# veri setleri (scripts/download_data.py ile indirilir)
+data/raw/*
+!data/raw/.gitkeep
+# ara eğitim çıktıları: ağırlıklar yeniden üretilebilir; metrics.json ve preprocess.json commit'lenir
+runs/**/model.pt
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
