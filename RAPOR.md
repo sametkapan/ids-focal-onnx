@@ -7,8 +7,8 @@
 |---|---|
 | **Hazırlayan** | Samet Kapan |
 | **Bölüm** | Bilgisayar Mühendisliği, Kastamonu Üniversitesi |
-| **Ders** | ……………………………… |
-| **Öğretim Üyesi** | ……………………………… |
+| **Ders** | Ağ ve Bilgi Güvenliği |
+| **Öğretim Üyesi** | Dr. Öğr. Üyesi Ahmet Nusret Özalp |
 | **Tarih** | Aralık 2026 |
 | **Kaynak kod** | https://github.com/sametkapan/ids-focal-onnx |
 <!-- cover-end -->
